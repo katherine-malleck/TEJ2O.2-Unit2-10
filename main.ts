@@ -12,6 +12,7 @@ const myNeopixelStrip = neopixel.create(DigitalPin.P16, 4, NeoPixelMode.RGB)
 //setup
 basic.showIcon(IconNames.Happy)
 myNeopixelStrip.clear()
+myNeopixelStrip.showRainbow()
 myNeopixelStrip.show()
 
 // neopixels will now light uppp(wowowowowow)
